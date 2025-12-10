@@ -1,0 +1,351 @@
+[
+  {
+    "id": 1,
+    "title": "Bhagavad Gita",
+    "authors": [
+      {
+        "name": "Maharishi Ved Vyasa"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Scripture"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FBhagavad_gita.pdf?alt=media&token=9975b9c0-4e50-4cfb-b9dc-addfd05e4b97",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Bhagavad_gita.jpg"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Ramayana",
+    "authors": [
+      {
+        "name": "Maharishi Valmiki"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Epic"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2Framcharitmanas.pdf?alt=media&token=8aed9363-42a8-4827-8869-5ae03cbffa46",
+      "image/jpeg": "http://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Ramayan.jpg"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Mahabharata Volume 1",
+    "authors": [
+      {
+        "name": "Maharishi Ved Vyasa"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Epic"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FMahabharata%20Volume%201.pdf?alt=media&token=3736e955-2d82-4b4b-a36c-7856389112a5",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Mahabharata%201.webp"
+    }
+  },
+
+  {
+    "id": 4,
+    "title": "Mahabharata Volume 2",
+    "authors": [
+      {
+        "name": "Maharishi Ved Vyasa"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Epic"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FMahabharata%20Volume%202.pdf?alt=media&token=b976957e-d868-4719-90a7-3c69bbb92724",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Mahabharata%202.webp"
+    }
+  },
+
+  {
+    "id": 5,
+    "title": "Mahabharata Volume 3",
+    "authors": [
+      {
+        "name": "Maharishi Ved Vyasa"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Epic"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FMahabharata%20Volume%203.pdf?alt=media&token=730939d5-ba29-4f4e-9228-8d1381870fc4",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Mahabharata%203.jpeg"
+    }
+  },
+
+  {
+    "id": 6,
+    "title": "Mahabharata Volume 4",
+    "authors": [
+      {
+        "name": "Maharishi Ved Vyasa"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Epic"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FMahabharata%20Volume%204.pdf?alt=media&token=1955e467-3d0f-4092-aa2d-5e0413cab7d9",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Mahabharata%204.jpeg"
+    }
+  },
+
+
+  {
+    "id": 7,
+    "title": "Mahabharata Volume 5",
+    "authors": [
+      {
+        "name": "Maharishi Ved Vyasa"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Epic"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FMahabharata%20Volume%205.pdf?alt=media&token=4910dca4-a4e9-48c4-aad1-be971a8e890c",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Mahabharata%205.jpeg"
+    }
+  },
+
+  {
+    "id": 8,
+    "title": "Mahabharata Volume 6",
+    "authors": [
+      {
+        "name": "Maharishi Ved Vyasa"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Epic"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FMahabharata%20Volume%206.pdf?alt=media&token=777f99fc-60d1-447c-a7ae-0d3877d7d684",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Mahabharata%206.jpeg"
+    }
+  },
+
+
+  {
+    "id": 9,
+    "title": "Upanishads Part 1",
+    "authors": [
+      {
+        "name": "Various Sages"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Philosophy"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FUpanishads%20Part-1.pdf?alt=media&token=584d058b-1724-4592-8239-1ab1daff8c7c",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Upanishads.jpg"
+    }
+  },
+
+  {
+    "id": 10,
+    "title": "Upanishads Part 2",
+    "authors": [
+      {
+        "name": "Various Sages"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Philosophy"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FUpanishads%20Part-2.pdf?alt=media&token=320dd539-bfea-4dcf-be33-86e390b1108c",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Upanishads.jpg"
+    }
+  },
+
+  {
+    "id": 11,
+    "title": "Upanishads Part 3",
+    "authors": [
+      {
+        "name": "Various Sages"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Philosophy"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FUpanishadsPart-3.pdf?alt=media&token=c683b8b0-befe-4c7d-930c-0886e15e97b4",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Upanishads.jpg"
+    }
+  },
+  {
+    "id": 12,
+    "title": "Shiva Purana 1",
+    "authors": [
+      {
+        "name": "Maharishi Ved Vyasa"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Purana"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FShiva%20Mahapuran%201.pdf?alt=media&token=ce07076e-11a9-445f-b402-1305632d9d18",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Shiva.jpg"
+    }
+  },
+
+  {
+    "id": 13,
+    "title": "Shiva Purana 2",
+    "authors": [
+      {
+        "name": "Maharishi Ved Vyasa"
+      }
+    ],
+    "summaries": [],
+    "translators": [],
+    "subjects": [
+      "Purana"
+    ],
+    "bookshelves": [
+      "Category: Hindu Scripture"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "copyright": false,
+    "media_type": "Text",
+    "formats": {
+      "text/html": "https://firebasestorage.googleapis.com/v0/b/tracking-6a55d.firebasestorage.app/o/Book%20Hub%20Pauranik-Books%2FShiva%20Mahapuran%202.pdf?alt=media&token=6927448f-d3e6-45ba-9ff2-4b251294db7d",
+      "image/jpeg": "https://github.com/Rahulsingh0629/Book-Hub-images/blob/main/Shiva.jpg"
+    }
+  }
+]
